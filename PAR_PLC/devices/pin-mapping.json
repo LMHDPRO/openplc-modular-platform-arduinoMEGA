@@ -1,0 +1,104 @@
+[
+  {
+    "pin": "30",
+    "pinType": "digitalInput",
+    "address": "%IX0.0",
+    "name": "D_INPUT1"
+  },
+  {
+    "pin": "32",
+    "pinType": "digitalInput",
+    "address": "%IX0.1",
+    "name": "D_INPUT2"
+  },
+  {
+    "pin": "34",
+    "pinType": "digitalInput",
+    "address": "%IX0.2",
+    "name": "D_INPUT3"
+  },
+  {
+    "pin": "36",
+    "pinType": "digitalInput",
+    "address": "%IX0.3",
+    "name": "D_INPUT4"
+  },
+  {
+    "pin": "2",
+    "pinType": "digitalInput",
+    "address": "%IX0.4",
+    "name": "D_Input_HS"
+  },
+  {
+    "pin": "38",
+    "pinType": "digitalOutput",
+    "address": "%QX0.0",
+    "name": "D_Ouput_RY1"
+  },
+  {
+    "pin": "40",
+    "pinType": "digitalOutput",
+    "address": "%QX0.1",
+    "name": "D_Ouput_RY2"
+  },
+  {
+    "pin": "42",
+    "pinType": "digitalOutput",
+    "address": "%QX0.2",
+    "name": "D_Ouput_TR1"
+  },
+  {
+    "pin": "44",
+    "pinType": "digitalOutput",
+    "address": "%QX0.3",
+    "name": "D_Ouput_TR2"
+  },
+  {
+    "pin": "A0",
+    "pinType": "analogInput",
+    "address": "%IW0",
+    "name": "Input_Volt1"
+  },
+  {
+    "pin": "A1",
+    "pinType": "analogInput",
+    "address": "%IW1",
+    "name": "Input_Volt2"
+  },
+  {
+    "pin": "A2",
+    "pinType": "analogInput",
+    "address": "%IW2",
+    "name": "Input_Curr1"
+  },
+  {
+    "pin": "A3",
+    "pinType": "analogInput",
+    "address": "%IW3",
+    "name": "Input_Curr2"
+  },
+  {
+    "pin": "5",
+    "pinType": "analogOutput",
+    "address": "%QW0",
+    "name": "Out_Volt1"
+  },
+  {
+    "pin": "6",
+    "pinType": "analogOutput",
+    "address": "%QW1",
+    "name": "Out_Volt2"
+  },
+  {
+    "pin": "7",
+    "pinType": "analogOutput",
+    "address": "%QW2",
+    "name": "Out_Curr1"
+  },
+  {
+    "pin": "8",
+    "pinType": "analogOutput",
+    "address": "%QW3",
+    "name": "Out_Curr2"
+  }
+]

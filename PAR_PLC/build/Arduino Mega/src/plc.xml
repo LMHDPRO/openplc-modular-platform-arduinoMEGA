@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0201" xmlns:xsd="http://www.w3.org/2001/XMLSchema-instance" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:ns1="http://www.plcopen.org/xml/tc6_0201">
+  <fileHeader companyName="Unknown" productName="Unnamed" productVersion="1" creationDateTime="2026-05-09T02:10:37"/>
+  <contentHeader name="Unnamed" modificationDateTime="2026-05-09T02:10:37">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="16" y="16"/>
+      </fbd>
+      <ld>
+        <scaling x="16" y="16"/>
+      </ld>
+      <sfc>
+        <scaling x="16" y="16"/>
+      </sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes/>
+    <pous>
+      <pou name="FB_DianaCore" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="din_0">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="din_1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="din_2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="din_3">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="din_4">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="ain_0">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="ain_1">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="ain_2">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="ain_3">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_0">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_1">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_2">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_3">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="dout_0">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="dout_1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="dout_2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="dout_3">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="peso_g">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="listo">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="calibrando">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="cal_estado">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="cal_ref_x10">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="cal_error_x10">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="cal_digit">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="enc_conteo">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="enc_click">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="enc_estado">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_pagina">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="oled_retara">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_cal_trig">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_togglery1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_tog_ry1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_tog_ry2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_tog_tr1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="oled_tog_tr2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="aout_pct_ao1">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_pct_ao2">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_pct_ao3">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+            <variable name="aout_pct_ao4">
+              <type>
+                <INT/>
+              </type>
+            </variable>
+          </outputVars>
+          <localVars>
+            <variable name="hasBeenInitialized">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml:p><![CDATA[{{
+FB_DIANACORE_VARS vars;
+vars.DIN_0 = &data__->DIN_0.value;
+vars.DIN_1 = &data__->DIN_1.value;
+vars.DIN_2 = &data__->DIN_2.value;
+vars.DIN_3 = &data__->DIN_3.value;
+vars.DIN_4 = &data__->DIN_4.value;
+vars.AIN_0 = &data__->AIN_0.value;
+vars.AIN_1 = &data__->AIN_1.value;
+vars.AIN_2 = &data__->AIN_2.value;
+vars.AIN_3 = &data__->AIN_3.value;
+vars.AOUT_0 = &data__->AOUT_0.value;
+vars.AOUT_1 = &data__->AOUT_1.value;
+vars.AOUT_2 = &data__->AOUT_2.value;
+vars.AOUT_3 = &data__->AOUT_3.value;
+vars.DOUT_0 = &data__->DOUT_0.value;
+vars.DOUT_1 = &data__->DOUT_1.value;
+vars.DOUT_2 = &data__->DOUT_2.value;
+vars.DOUT_3 = &data__->DOUT_3.value;
+vars.PESO_G = &data__->PESO_G.value;
+vars.LISTO = &data__->LISTO.value;
+vars.CALIBRANDO = &data__->CALIBRANDO.value;
+vars.CAL_ESTADO = &data__->CAL_ESTADO.value;
+vars.CAL_REF_X10 = &data__->CAL_REF_X10.value;
+vars.CAL_ERROR_X10 = &data__->CAL_ERROR_X10.value;
+vars.CAL_DIGIT = &data__->CAL_DIGIT.value;
+vars.ENC_CONTEO = &data__->ENC_CONTEO.value;
+vars.ENC_CLICK = &data__->ENC_CLICK.value;
+vars.ENC_ESTADO = &data__->ENC_ESTADO.value;
+vars.OLED_PAGINA = &data__->OLED_PAGINA.value;
+vars.OLED_RETARA = &data__->OLED_RETARA.value;
+vars.OLED_CAL_TRIG = &data__->OLED_CAL_TRIG.value;
+vars.OLED_TOGGLERY1 = &data__->OLED_TOGGLERY1.value;
+vars.OLED_TOG_RY1 = &data__->OLED_TOG_RY1.value;
+vars.OLED_TOG_RY2 = &data__->OLED_TOG_RY2.value;
+vars.OLED_TOG_TR1 = &data__->OLED_TOG_TR1.value;
+vars.OLED_TOG_TR2 = &data__->OLED_TOG_TR2.value;
+vars.AOUT_PCT_AO1 = &data__->AOUT_PCT_AO1.value;
+vars.AOUT_PCT_AO2 = &data__->AOUT_PCT_AO2.value;
+vars.AOUT_PCT_AO3 = &data__->AOUT_PCT_AO3.value;
+vars.AOUT_PCT_AO4 = &data__->AOUT_PCT_AO4.value;
+}}
+if hasBeenInitialized = False then
+{{
+fb_dianacore_setup(&vars);
+}}
+hasBeenInitialized := True;
+end_if;
+{{
+fb_dianacore_loop(&vars);
+}}]]></xhtml:p>
+          </ST>
+        </body>
+        <documentation>
+          <xhtml:p><![CDATA[ ]]></xhtml:p>
+        </documentation>
+      </pou>
+      <pou name="main" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="core">
+              <type>
+                <derived name="FB_DIANACORE"/>
+              </type>
+            </variable>
+            <variable name="v_din0" address="%IX0.0">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_din1" address="%IX0.1">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_din2" address="%IX0.2">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_din3" address="%IX0.3">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_din4" address="%IX0.4">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ain0" address="%IW0">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ain1" address="%IW1">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ain2" address="%IW2">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ain3" address="%IW3">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ry1" address="%QX0.0">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ry2" address="%QX0.1">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_tr1" address="%QX0.2">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_tr2" address="%QX0.3">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ao1" address="%QW0">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ao2" address="%QW1">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ao3" address="%QW2">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+            <variable name="v_ao4" address="%QW3">
+              <type>
+                <INT/>
+              </type>
+              <initialValue>
+                <simpleValue value="0"/>
+              </initialValue>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml:p><![CDATA[core(
+    din_0  := v_din0,
+    din_1  := v_din1,
+    din_2  := v_din2,
+    din_3  := v_din3,
+    din_4  := v_din4,
+    ain_0  := v_ain0,
+    ain_1  := v_ain1,
+    ain_2  := v_ain2,
+    ain_3  := v_ain3,
+    aout_0 := v_ao1,
+    aout_1 := v_ao2,
+    aout_2 := v_ao3,
+    aout_3 := v_ao4,
+    dout_0 := v_ry1,
+    dout_1 := v_ry2,
+    dout_2 := v_tr1,
+    dout_3 := v_tr2
+);
+
+IF core.oled_tog_ry1 THEN v_ry1 := NOT v_ry1; END_IF;
+IF core.oled_tog_ry2 THEN v_ry2 := NOT v_ry2; END_IF;
+IF core.oled_tog_tr1 THEN v_tr1 := NOT v_tr1; END_IF;
+IF core.oled_tog_tr2 THEN v_tr2 := NOT v_tr2; END_IF;
+
+v_ao1 := (core.aout_pct_ao1 * 1023) / 100;
+v_ao2 := (core.aout_pct_ao2 * 1023) / 100;
+v_ao3 := (core.aout_pct_ao3 * 1023) / 100;
+v_ao4 := (core.aout_pct_ao4 * 1023) / 100;]]></xhtml:p>
+          </ST>
+        </body>
+        <documentation>
+          <xhtml:p><![CDATA[ ]]></xhtml:p>
+        </documentation>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations>
+      <configuration name="Config0">
+        <resource name="Res0">
+          <task name="task0" priority="1" interval="T#20ms">
+            <pouInstance name="instance0" typeName="main"/>
+          </task>
+        </resource>
+      </configuration>
+    </configurations>
+  </instances>
+</project>
